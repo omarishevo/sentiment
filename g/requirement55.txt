@@ -1,0 +1,12 @@
+streamlit==1.39.0
+pandas==2.2.3
+numpy==1.26.4
+yfinance==0.2.48
+tweepy==4.14.0
+textblob==0.17.1
+scikit-learn==1.5.2
+matplotlib==3.9.2
+seaborn==0.13.2
+requests==2.32.3
+python-dateutil==2.9.0.post0
+nltk==3.9.1
